@@ -46,10 +46,4 @@ Terminal Ghost is designed with a layered, performance-first architecture:
 * Zsh or Bash
 * [Ollama](https://ollama.com/) running locally (with your preferred model pulled)
 
-### Installation
 
-1. **Clone the repository: (Still under building)**
-   ```bash
-   git clone [https://github.com/team-phantom/ghost.git](https://github.com/team-phantom/ghost.git)
-   cd ghost
-   
